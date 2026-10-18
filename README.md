@@ -15,7 +15,7 @@ A modern, **local-first Chrome extension** for reviewing and selectively deletin
 [![Platform Support](https://img.shields.io/badge/Platforms-Chrome%2C%20Edge%2C%20Brave%2C%20Opera%2C%20Vivaldi-green)](https://www.google.com/chrome/)
 
 <p align="center">
-  <img src="https://repository-images.githubusercontent.com/1132546702/51f2600e-ef7f-4389-b2c0-7ccf84c258fb" alt="Tweet Removal Tool Preview" width="800">
+  <img src="https://raw.githubusercontent.com/iteratequickly/Tweet-Removal-Tool/refs/heads/main/assets/banner.png" alt="Tweet Removal Tool Preview" width="800">
 </p>
 
 ---
